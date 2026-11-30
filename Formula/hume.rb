@@ -7,19 +7,19 @@ class Hume < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/cvlmtg/HUME/releases/download/v0.22.2/hume-0.22.2-0d9059914-aarch64-apple-darwin.tar.gz"
-      sha256 "01db35354f2797d52ae86e0a02ec43de760e1aa07466cf50d77a3d0d8ae0b0ac"
+      url "https://github.com/cvlmtg/HUME/releases/download/v0.23.0/hume-0.23.0-b754d2731-aarch64-apple-darwin.tar.gz"
+      sha256 "43164a4d13524f663f6d80d7713870ffd8f0997e89c8f5e41a4cf3f5d791b053"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/cvlmtg/HUME/releases/download/v0.22.2/hume-0.22.2-0d9059914-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2079954a0745328358b037a1c3c73526202f3b441d3780fa6e774ff92f22707c"
+      url "https://github.com/cvlmtg/HUME/releases/download/v0.23.0/hume-0.23.0-b754d2731-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "62c4c46abeac9033cf41d75af7a5b674bb76e468d58783f0d070e12f94c49474"
     end
     on_arm do
-      url "https://github.com/cvlmtg/HUME/releases/download/v0.22.2/hume-0.22.2-0d9059914-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "32114beccef0f065e99c52c0c48da04bfca49513cc45c95bd1abb43598d9c5aa"
+      url "https://github.com/cvlmtg/HUME/releases/download/v0.23.0/hume-0.23.0-b754d2731-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "2af2a47d58121596ab9f6eac146d4bf8021c12173c1342f15fcd292feb37faf5"
     end
   end
 
